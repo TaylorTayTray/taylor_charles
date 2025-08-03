@@ -1,295 +1,108 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <title>Hillary  Personal Portfolio</title>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
-   
-    <link rel="stylesheet" href="pagee.css" />
-  </head>
-  <body>
-      <div class="scroll-up-btn">
-        <i class="fas fa-angle-up"></i>
-      </div>
-      <!-- Header -->
-      <nav class="navbar">
-        <div class="max-width">
-          <div class="logo"><a href="#"><span>Hillcid</span><span>.com</span></a></div>
-          <ul class="menu">
-            <li><a href="#home" class="menu-btn"><strong>Home</strong></a></li>
-            <li><a href="#about" class="menu-btn"><strong>About</strong></a></li>
-            <li><a href="#Interests" class="menu-btn"><strong>Interests</strong></a></li>
-            <li><a href="#skills" class="menu-btn"><strong>Skills</strong></a></li>
-            <li><a href="#projects" class="menu-btn"><strong>Projects</strong></a></li>
-            <li><a href="#contact" class="menu-btn"><strong>Contact</strong></a></li>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Taylor Charles Odero | Portfolio</title>
+  <link rel="stylesheet" href="pagee.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="header-content">
+        <h1>Taylor Charles Odero</h1>
+        <p class="tagline">Driving Instructor & Content Creator</p>
+        <nav class="nav">
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#resume">Resume</a></li>
           </ul>
-          <div class="menu-btn">
-            <i class="fas fa-bars"></i>
-          </div>
-        </div>
-      </nav>
+        </nav>
+      </div>
+    </header>
 
-      <!-- Home -->
-      <section class="home" id="home">
-        <div class="max-width">
-          <div class="home-content">
-            <div class="text-1">Hello, This is</div>
-            <div class="text-2">am KASONGO</div>
-            <div class="text-3">And I'm a SystDeveloper<span class="typing"></span></div>
-            <a href="#">Hire me</a>
-          </div>
-        </div>
-      </section>
-
-      <!--  About  -->
-      <section class="about" id="about">
-        <div class="max-width">
-          <h2 class="title">About Me</h2>
-          <div class="about-content">
-            <div class="column left">
-              <img src="./profile.png.jpg" alt="Profile Image" style="border-radius: 100%; width: 400px; height: 400px;">
-            </div>
-            <div class="column right">
-              <div class="text">I'm KASONGO and I'm a <span class="typing-2"></span></div>
-              <p>Seeking an entry-level opportunity with an esteemed organization where I can utilize my skills & enhance learning in the field of work. Capable of mastering new technologies.</p>
-              <br>
-              <div class="text">Why Work With Me</div>
-              <p>I'm a great communicator & love to invest the necessary time to understand the customer's problem very well.</p>
-              <div class="text"> Education background</div>              
-              <p>I'm a quick learner and I can adapt to new technologies and environments easily.<br> I hold a diploma in pharmacy, with comprehensive knowledge and hands-on experience in pharmaceutical sciences. For further details, please refer to the attached downloadable CV</p>
-
-              <a href="HLcvv.pdf" target="blank">Download CV</a>
-            </div>
+    <main>
+      <!-- ABOUT -->
+      <section id="about" class="section about">
+        <h2>About Me</h2>
+        <div class="about-grid">
+          <img src="taylor-profile.png" alt="Taylor Charles Odero" class="profile-pic" />
+          <div>
+            <p>Hi, I'm <strong>Taylor Charles Odero</strong>, based in Ras-La’ffan, Qatar. Fluent in English and Swahili, with basic German (A1).</p>
+            <ul class="contact-details">
+              <li><strong>Email:</strong> <a href="mailto:taylortaytray@gmail.com">taylortaytray@gmail.com</a></li>
+              <li><strong>Phone (Qatar):</strong> +974 52011780</li>
+              <li><strong>WhatsApp (Kenya):</strong> +254113816351</li>
+            </ul>
+            <a href="Taylor_CV.pdf" download class="btn">Download My CV</a>
           </div>
         </div>
       </section>
 
-      <!-- Interests -->
-      <section class="Interests" id="Interests">
-        <div class="max-width">
-            <h2 class="title">My Interests</h2>
-            <!-- Optional subtitle -->
-             <span class="subtitle">- What I Enjoy? -</span>
-             <div class="Int-content">
-             <div class="card">
-                <div class="box">
-                    <i class="fas fa-laptop-code"></i>
-                    <div class="text">i LOVE MY PEOPLE KENYA</div>
-                    <p>I LIKE GOING TO MAANCDAMANO.</p>
-
-                </div>
-             </div>   
-            <div class="card">
-              <div class="box">
-                <i class="fas fa-user-secret"></i>
-                <div class="text">STEALING PUBLIC FUNDSs</div>
-                <p>I enjoy GIVING TITTHE TO CHURCHES styles and narrative techniques in ure.</p>
-                     
-  
-            </div>
-            </div>
-            <div class="card">
-                <div class="box">
-                   <i class="fas fa-code"></i>
-                   <div class="text">Web development</div>
-                   <p>As a passionate web developer, I am creating a custom-coded website with a Liquid template design, aimed at helping communities educate themselves on essential medical knowledge such as first aid.</p>
-                   </div>
-                </div>
-            </div>
+      <!-- SKILLS -->
+      <section id="skills" class="section skills">
+        <h2>Technical Skills</h2>
+        <div class="skills-grid">
+          <div><i class="fab fa-html5"></i> HTML</div>
+          <div><i class="fab fa-css3-alt"></i> CSS</div>
+          <div><i class="fab fa-js-square"></i> JavaScript</div>
+          <div><i class="fas fa-file-excel"></i> Microsoft Office</div>
+          <div><i class="fas fa-database"></i> Data Entry</div>
         </div>
       </section>
 
-      <!-- Skills -->
-      <section class="skills" id="skills">
-        <div class="max-width">
-          <h2 class="title">My Skills</h2>
-          <div class="skills-content">
-            <div class="column left">
-
-              <div class="text">INTERNSHIP & EMBLOYMENT</div>
-              <p>
-                <li class="intern">Embloyee at Mpharma Africa</li>
-                <li class="intern"> I listen to radios</li>
-                <li class="intern">Attachee </li>
-              </p>
-
-              <br>
-              <div class="text">PROJECT</div>
-
-              <p>
-                <li class="project">Personal Portfolio (HTML, CSS, js</li>                
-                <li class="project">Heath awareness website for societies to learn medical insights like first aid training programme.</li>                            
-                <li class="project">Currently Working on a HILLCID Health Management System</li>
-              </p>
-
-              <br>
-              <div class="text">DEVELOPMENT SKILLS</div>
-
-              <p>
-                I'm familiar & work on a daily basis with HTML, CSS, JavaScrip and other modern frameworks.
-              </p>
-              <a href="#" target="blank">HOME...</a>
-            </div>
-            <div class="column right">
-              <div class="bars">
-                <div class="info">
-                  <span>Python</span>
-                  <span>40%</span>
-                </div>
-                
-              <div class="bars">
-                <div class="info">
-                  <span>HTML</span>
-                  <span>80%</span>
-                </div>
-                
-              <div class="bars">
-                <div class="info">
-                  <span>CSS</span>
-                  <span>50%</span>
-                </div>
-               
-              <div class="bars">
-                <div class="info">
-                  <span>JavaScript</span>
-                  <span>40%</span>
-                </div>
-                
-              <div class="bars">
-                <div class="info">
-                  <span>Bootstraps</span>
-                  <span>20%</span>
-                </div>
-                
-              <div class="bars">
-                <div class="info">
-                  <span>Django</span>
-                  <span>20%</span>
-                </div>               
-              
-            </div>
+      <!-- PROJECTS -->
+      <section id="projects" class="section projects">
+        <h2>Projects</h2>
+        <div class="projects-gallery">
+          <div class="project-card">
+            <img src="driving-channel.png" alt="Driving Channel" />
+            <h3>YouTube Driving Channel</h3>
+            <p>Educational driving content for learners in Qatar and beyond.</p>
+            <a href="https://www.youtube.com/channel/UCbCQtv2SegrHf3YHL3PtT9w?sub_confirmation=1" target="_blank" class="btn">Visit Channel</a>
           </div>
         </div>
       </section>
 
-      <!-- Projects -->
-      <section class="projects" id="projects">
-        <div class="max-width">
-          <h2 class="title">My Projects</h2>
-          <div class="carousel owl-carousel">
-            <div class="card">
-              <div class="box">
-                <img src="hilcidhms.png" alt="Hillcid Health Manageent System">
-                <div class="text">Health Management System</div>
-                <p>#Project Details:-The Hillcid Health Management System is an all-inclusive digital platform created to simplify healthcare management, elevate the quality of patient care, <br> and boost the efficiency of operations..</p>
-              </div>
-            </div>
-            <div class="card">
-              <div class="box">
-                <img src="nakurulevel.png" alt="Nakuru level v Hospital">
-                <div class="text">Research Project</div>
-                <p>#Project Details:- Research on Patient Satisfaction with Pharmacy outpatient services at Nakuru level v Hospital.</p>
-              </div>
-            </div>
-            
-            </div>
-          </div>
-        </div>
+      <!-- CONTACT -->
+      <section id="contact" class="section contact">
+        <h2>Contact Me</h2>
+        <p>If you'd like to collaborate, feel free to reach out!</p>
+        <form class="contact-form">
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Your Email" required />
+          <input type="text" placeholder="Subject" required />
+          <textarea rows="5" placeholder="Message..." required></textarea>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
       </section>
 
-      <!-- Contact -->
-      <section class="contact" id="contact">
-        <div class="max-width">
-          <h2 class="title">Contact Me</h2>
-          <div class="contact-content">
-            <div class="column left">
-              <div class="text">Get in Touch</div>
-              <p>Feel free to get in touch with me. I am always open to discussing new projects, creative ideas or opportunities to be a part of your visions. Email me with any questions or inquiries. I'll happy to answer your questions and set up a meeting with you.</p>
-              <div class="icons">
-
-                <a href="#">
-                  <div class="row">
-                    <i class="fa-solid fa-user-large"></i>
-                    <div class="info">
-                      <div class="head">Name</div>
-                      <div class="sub-title"><a href="#" style="text-decoration: none; color: #333;"> Hillary Kore</a></div>
-                    </div>
-                  </div>
-                </a>
-
-                <div class="row">
-                  <i class="fa-solid fa-location-dot"></i>
-                  <div class="info">
-                    <div class="head"> Address</div>
-                    <div class="sub-title"> P.O BOX 00200, NAIROBI, KENYA</div>
-                  </div>
-                </div>
-
-                <div class="row">
-                  <i class="fa-solid fa-envelope"></i>
-                  <div class="info">
-                    <div class="head">Email</div>
-                    <div class="sub-title"><a href="mailto:#" style="text-decoration: none; color: #333;"> kasongo@gmail.com</a></div>
-                  </div>
-                </div>
-
-                <div class="row">
-                  <i class="bi bi-translate"></i>
-                  <div class="info">
-                    <div class="head">Language Known</div>
-                    <div class="sub-title">English, Kiswahili </div>
-                  </div>
-                </div>
-
-                <br>
-
-                <!-- Social -->
-                <div class="social-menu">
-                  <ul>
-                    <li><a href="#"><i class="fa-brands fa-github"></i></a></li>
-                    <li><a href="#"><i class="fa-brands fa-linkedin-in"></i></a></li>
-                    <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
-                    <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
-                    <li><a href="#" title="Get Educate with Us"><i class="fa-solid fa-graduation-cap"></i></a></li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-
-            <!-- Reach -->
-            <div class="column right">
-              <div class="text">Message me</div>
-              <form action="#">
-                <div class="fields">
-                  <div class="field name">
-                    <input type="text" placeholder="Your Name" required>
-                  </div>
-                  <div class="field email">
-                    <input type="email" placeholder="Your Email" required>
-                  </div>
-                </div>
-                <div class="field">
-                  <input type="text" placeholder="Subject" required>
-                </div>
-                <div class="field textarea">
-                  <textarea cols="30" rows="10" placeholder="Message.." required></textarea>
-                </div>
-                <div class="button-area">
-                  <button type="submit">Send message</button>
-                </div>
-              </form>
-            </div>
-          </div>
-        </div>
+      <!-- RESUME -->
+      <section id="resume" class="section resume">
+        <h2>View My Resume</h2>
+        <iframe src="Taylor_CV.pdf" width="100%" height="600px" style="border: none;"></iframe>
       </section>
+    </main>
 
-      <!-- Footer -->
-      <footer>
-        <span>
-          <a href="#"> Hill</a> | <span class="far fa-copyright"></span> 2025 All Rights Reserved. Privacy Policy
-        </span>
-      </footer>
-        </body>
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="social-icons">
+        <a href="https://instagram.com/t_t_t.ai" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://facebook.com/TaylorTayTray" target="_blank"><i class="fab fa-facebook"></i></a>
+        <a href="https://tiktok.com/@taylortaytray" target="_blank"><i class="fab fa-tiktok"></i></a>
+        <a href="https://github.com/TaylorTayTray" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://x.com/TaylorTayTray" target="_blank"><i class="fab fa-x-twitter"></i></a>
+        <a href="https://linkedin.com/in/taylor-charles-odero-a09969376" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="#" onclick="alert('Discord: taylortaytray'); return false;"><i class="fab fa-discord"></i></a>
+      </div>
+      <p>&copy; 2025 Taylor Charles Odero • All rights reserved.</p>
+    </footer>
+  </div>
+
+  <script src="https://kit.fontawesome.com/a076d05399.js"></script>
+</body>
 </html>
-
-
